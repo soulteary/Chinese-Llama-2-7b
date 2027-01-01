@@ -130,3 +130,13 @@ torchrun --nnodes=1 --node_rank=0 --nproc_per_node=8 \
 ## 微信交流群
 
 <img src=".github/QRcode.jpg" alt="微信交流群" width="300"/>
+
+## Offline CPU verification
+
+Install the CPU builds of torch 2.16.0 and torchvision 0.29.2 with Python
+3.13, then run `python -m pip install -r requirements.txt` and
+`HF_HUB_OFFLINE=1 GRADIO_ANALYTICS_ENABLED=False python smoke.py`.
+
+The basic-chat check exercises history formatting and UI callbacks with a substitute stream. No pretrained weights are downloaded. The GPU recipes use
+the PyTorch 2.16.0 CUDA 13.2 runtime. Check driver compatibility before
+running them. Source releases do not publish container images.
